@@ -1,0 +1,17 @@
+{
+  "integration": "qodercli",
+  "version": "0.16.2",
+  "installed_at": "2026-08-17T03:24:04.402940+00:00",
+  "files": {
+    ".qoder/commands/speckit.analyze.md": "b96c62808ed5034a9ef6e869d5d3e344dcd6dec45723840b885cdc68c13bd5ee",
+    ".qoder/commands/speckit.clarify.md": "7fc686be9008872c22a7c8f8b87ba2eb85a788524fa444b4252d5b200703cf3a",
+    ".qoder/commands/speckit.constitution.md": "ee4c2478869798b95c7f884ddef2a2aee04170a81e7c9009345261d5a402900d",
+    ".qoder/commands/speckit.implement.md": "81ee05114a30bc644c89dd69eb9d396b757ad633f28b25483fe496ae7cb5bb44",
+    ".qoder/commands/speckit.converge.md": "8820d0532d9ce673686907a20d42002608bd9738395f4c676eaf1d2102fc55e2",
+    ".qoder/commands/speckit.plan.md": "439d9d5504b65d1950b77a7643298e2d9456a84ff3e2549acef93316dab8dd01",
+    ".qoder/commands/speckit.checklist.md": "f3891a20a7e3481d18bc7c39ac5d9156e3ec901e7d5ed66320da93b5a4607add",
+    ".qoder/commands/speckit.specify.md": "4317296c28a8ccdbe41c7769147a6d85090815c91634250330f107485607b246",
+    ".qoder/commands/speckit.tasks.md": "1f2fb0b1dd84bd2ad6288bea6322a3e258cda114f151cc11bbdf8d1ad277c04d",
+    ".qoder/commands/speckit.taskstoissues.md": "990d4fbb822457ff9f5546a59046b7239dc857e4ca2603f71cabedcbbfa28a44"
+  }
+}

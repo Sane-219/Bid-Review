@@ -1,0 +1,40 @@
+# Universal
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+*.tsbuildinfo
+
+# Node
+node_modules/
+dist/
+build/
+dev-dist/
+coverage/
+.env*
+
+# 应用运行时产物（本地数据不上 git，宪法: 数据本地留存）
+app/backend/storage/
+app/backend/lancedb_data/
+samples/documents/
+samples/reports_out/
+*.db
+
+# 调试截图 / IDE 缓存 / e2e 产物
+/*.png
+.qoder/
+app/frontend/test-results/
+app/frontend/playwright-report/

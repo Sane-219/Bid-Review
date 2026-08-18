@@ -1,0 +1,54 @@
+# 招投标文件智能审查平台 - 后端依赖（版本按宪法基线固定）
+# Python 基线: 3.10（代码保持 3.10 兼容）
+
+# Web 框架
+fastapi==0.115.2
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12
+sse-starlette==2.1.3
+
+# ORM / 数据库（宪法: SQLAlchemy 2.0 async + Alembic + MySQL 8.0 utf8mb4）
+sqlalchemy==2.0.36
+alembic==1.14.0
+aiomysql==0.2.0
+pydantic==2.10.3
+pydantic-settings==2.7.0
+
+# 任务队列（宪法: BullMQ + Memurai）
+bullmq==2.13.0
+
+# OCR / 文档解析（宪法: PaddleOCR + Unstructured.io，全本地；惰性导入）
+paddleocr==2.9.1
+paddlepaddle==2.6.2
+unstructured==0.16.13
+# unstructured[pdf] 兼容固定版本：新版 pdfminer.six 移除 PSSyntaxError 导致 unstructured 0.16 导入失败
+pdfminer.six==20240706
+# Windows 下 unstructured 文件类型检测依赖 libmagic 运行时
+python-magic-bin==0.4.14
+
+# 分块 / 嵌入 / 向量（宪法: LangChain 分块 + multilingual-MiniLM + LanceDB）
+langchain-text-splitters==0.3.4
+sentence-transformers==3.3.1
+# 注: 0.17.2/0.17.1 的 pylance beta 依赖无本平台 wheel，取最近可用 0.18.0
+lancedb==0.18.0
+
+# LLM（经企业脱敏网关）
+httpx==0.28.1
+
+# 报告导出（宪法: ReportLab + python-docx + openpyxl）
+# 注: 4.2.9 不存在于 PyPI，取最近可用 4.2.5（实施记录见 README）
+reportlab==4.2.5
+python-docx==1.1.2
+openpyxl==3.1.5
+
+# 工具
+python-dateutil==2.9.0.post0
+
+# 测试
+pytest==8.3.4
+pytest-asyncio==0.24.0
+aiosqlite==0.20.0
+pypdf==5.1.0
+
+# 代码质量
+ruff==0.8.4

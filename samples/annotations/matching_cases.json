@@ -1,0 +1,111 @@
+{
+  "description": "匹配回归标注集（T042）：qualification 条款 × 资质库 → 期望三态结论。deadline 与 expiry_days 为全局设定，expiry 语义由有效期硬规则判定。",
+  "deadline": "2026-09-01",
+  "expiry_days": 30,
+  "cases": [
+    {
+      "id": "case-01",
+      "description": "资质完全覆盖要求（satisfied）",
+      "requirement": "投标人须具备市政公用工程施工总承包一级资质",
+      "qualifications": [
+        {
+          "name": "市政公用工程施工总承包一级资质证书",
+          "evidence": "我公司持有市政公用工程施工总承包一级资质证书",
+          "valid_until": "2027-06-30"
+        }
+      ],
+      "expected": "satisfied"
+    },
+    {
+      "id": "case-02",
+      "description": "项目经理执业资格覆盖（satisfied）",
+      "requirement": "拟派项目经理须具备一级注册建造师执业资格",
+      "qualifications": [
+        {
+          "name": "一级注册建造师证书",
+          "evidence": "拟派项目经理持有一级注册建造师证书",
+          "valid_until": null
+        }
+      ],
+      "expected": "satisfied"
+    },
+    {
+      "id": "case-03",
+      "description": "资质库无覆盖要素（missing）",
+      "requirement": "投标人须具备有效的安全生产许可证",
+      "qualifications": [
+        {
+          "name": "ISO9001质量管理体系认证证书",
+          "evidence": "我公司通过ISO9001质量管理体系认证",
+          "valid_until": null
+        }
+      ],
+      "expected": "missing"
+    },
+    {
+      "id": "case-04",
+      "description": "资质已过期早于投标截止（missing）",
+      "requirement": "投标人须具备有效的营业执照",
+      "qualifications": [
+        {
+          "name": "营业执照",
+          "evidence": "我公司持有合法有效的营业执照",
+          "valid_until": "2026-08-01"
+        }
+      ],
+      "expected": "missing"
+    },
+    {
+      "id": "case-05",
+      "description": "资质临期（距截止 20 天 < 30 天阈值，at_risk）",
+      "requirement": "投标人须具备有效的安全生产许可证",
+      "qualifications": [
+        {
+          "name": "安全生产许可证",
+          "evidence": "我公司持有安全生产许可证",
+          "valid_until": "2026-09-21"
+        }
+      ],
+      "expected": "at_risk"
+    },
+    {
+      "id": "case-06",
+      "description": "行政主管部门资质覆盖（satisfied）",
+      "requirement": "须具备建设行政主管部门颁发的工程监理综合资质",
+      "qualifications": [
+        {
+          "name": "工程监理综合资质证书",
+          "evidence": "我公司持有工程监理综合资质",
+          "valid_until": null
+        }
+      ],
+      "expected": "satisfied"
+    },
+    {
+      "id": "case-07",
+      "description": "业绩要求仅部分相关（覆盖度不足，at_risk 待人工复核）",
+      "requirement": "投标人须具备类似项目业绩不少于三个",
+      "qualifications": [
+        {
+          "name": "某市快速路改造项目业绩证明",
+          "evidence": "我公司2024年完成某市快速路改造项目",
+          "valid_until": null
+        }
+      ],
+      "expected": "at_risk"
+    },
+    {
+      "id": "case-08",
+      "description": "体系认证证书覆盖（satisfied）",
+      "requirement": "须具备质量管理体系认证证书",
+      "qualifications": [
+        {
+          "name": "ISO9001质量管理体系认证证书",
+          "evidence": "我公司通过ISO9001认证并取得质量管理体系认证证书",
+          "valid_until": null
+        }
+      ],
+      "expected": "satisfied"
+    }
+  ]
+}
